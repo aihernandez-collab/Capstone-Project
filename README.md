@@ -6,6 +6,22 @@ Overview
 
 A virtual cybersecurity lab designed to simulate an enterprise network and provide hands-on experience with network security, vulnerability assessment, and centralized security monitoring.
 
+## Network Architecture
+![Network Architecture](screenshots/network-diagram.png)
+
+## Virtual Infrastructure
+![Proxmox](screenshots/proxmox.png)
+
+## Docker Deployment
+![Portainer](screenshots/portainer.png)
+
+## Security Monitoring
+![Wazuh Workflow](screenshots/wazuh-workflow.png)
+
+![Docker Events](screenshots/docker-events.png)
+
+![Firewall Alerts](screenshots/pfsense-alerts.png)
+
 Technologies
 
 Infrastructure: Proxmox, Hyper-V, pfSense, VLANs
