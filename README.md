@@ -1,4 +1,4 @@
-#Virtual Cybersecurity Homelab & SOC
+# Virtual Cybersecurity Homelab & SOC
 
 Abram Hernandez | Chico State | CSCI 490 Senior Capstone
 
